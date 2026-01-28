@@ -1,0 +1,196 @@
+.catalogue {
+    background: white;
+    padding: 5rem 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.header h2 {
+    color: #1e293b;
+    font-size: 2rem;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.featured {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.videoWrapper {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.videoPlaceholder {
+    aspect-ratio: 16/10;
+    background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dateOverlay {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    color: white;
+}
+
+.day {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #d4a843;
+}
+
+.month {
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+.playButton {
+    width: 80px;
+    height: 80px;
+    background: rgba(212, 168, 67, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0f172a;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.playButton:hover {
+    transform: scale(1.1);
+    background: #d4a843;
+}
+
+.featuredContent h3 {
+    color: #1e293b;
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.featuredContent p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    background: #f8fafc;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.card:hover {
+    transform: translateX(10px);
+    background: #f1f5f9;
+    border-color: rgba(212, 168, 67, 0.3);
+}
+
+.cardIcon {
+    width: 50px;
+    height: 50px;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card h4 {
+    color: #1e293b;
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.digitalSolutions {
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a8a 100%);
+    padding: 2.5rem;
+    border-radius: 16px;
+    color: white;
+    text-align: center;
+    border: 1px solid rgba(212, 168, 67, 0.2);
+}
+
+.digitalSolutions h3 {
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.digitalSolutions p {
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+@media (max-width: 968px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1 1 calc(50% - 0.5rem);
+        min-width: 250px;
+    }
+}
+
+@media (max-width: 600px) {
+    .card {
+        flex: 1 1 100%;
+    }
+}

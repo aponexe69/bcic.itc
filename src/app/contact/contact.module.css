@@ -1,0 +1,124 @@
+.contact {
+    padding-top: 70px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 60%, #1e293b 100%);
+    padding: 6rem 0;
+    text-align: center;
+    color: white;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: white;
+}
+
+.content {
+    background: #f8fafc;
+    padding: 5rem 0;
+}
+
+.card {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 40px rgba(30, 58, 95, 0.08);
+    text-align: center;
+    border: 1px solid rgba(30, 58, 95, 0.08);
+}
+
+.card h2 {
+    color: #1e293b;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.description {
+    color: #64748b;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.infoItem {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    background: #f8fafc;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.icon {
+    font-size: 1.75rem;
+}
+
+.infoItem strong {
+    display: block;
+    color: #1e293b;
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+}
+
+.infoItem a {
+    color: #1e3a5f;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.infoItem a:hover {
+    color: #d4a843;
+}
+
+.social {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.socialLink {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2d5a8a 100%);
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.socialLink:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(30, 58, 95, 0.25);
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .card {
+        padding: 2rem 1.5rem;
+    }
+
+    .social {
+        flex-direction: column;
+    }
+}
